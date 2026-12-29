@@ -1,4 +1,4 @@
-# Build 20 · Component repositories
+# Build 21 · Component repositories
 
 The Orethium integration checkout contains the native Rust core, application network and release tests. Each focused checkout is exported from a frozen Git tree. Shared files remain in the integration checkout so that a complete local release can be verified offline after installing its dependencies. These are coordinated source snapshots. They do not synchronize unreviewed edits or create separate cryptocurrencies.
 
