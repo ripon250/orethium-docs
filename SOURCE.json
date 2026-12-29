@@ -22,14 +22,17 @@
     "docs/BUILD-17.md": "e25735dbbaba68f5e20d44b07433f0ff298ba083b1c0ae6730b12ae21d1ba776",
     "docs/BUILD-18.md": "61ee445969a252c8762bd3bafba49889aaf28f87cbca207484b1a6deeec299c6",
     "docs/BUILD-19.md": "dc16e5ce0d8d9f0f2b5b8e107e53f8c2ad624212f3ed9f1a347156658549b9b5",
-    "docs/COMPONENTS.md": "2f48df7dcdd1a763679718c673dc71c3b014d522e429c4af02f657f77bde2db8",
+    "docs/BUILD-20.md": "2d916f911427347f7e4092a1611526e619f8c600d909f7c6b0f1df74c5a31133",
+    "docs/COMPONENTS.md": "0e5c3ef08a81575844393ac57037bb89fb9f933b84f1a0038ac7c5dbcf1538a4",
     "docs/NATIVE-18.md": "37e0e51c74937593b5ae4748215928b4f7796c5dab6943cb3877a8a67e7c1916",
     "docs/NATIVE-19.md": "9cb4eb55d8bacaaae5bbb413283df62f23db913f8be64a4891157dbcfaaa1a81",
+    "docs/NATIVE-20.md": "fb0681969fa7490cb3198af1c55904dc1143834cfa43eca34fe4561b4d0dde84",
     "docs/OPERATORS-19.md": "bba0307466be877f794a03bfa1abe97127939d494f7f2cb7cc169821579de8f1",
+    "docs/OPERATORS-20.md": "db22bf75d652e7302fc336c3af7f1630c2f2e51bb0cef37e88bb46511265e286",
     "docs/QUANTUM-SECURITY.md": "bd8362c3d6089d505a0cf92001edf37979e021eb59fe2250cf72f5c2cb4ac9f9",
-    "docs/TYPESCRIPT.md": "5f26efb436022fb2d14b38840881739539ed9e418ac79b15788bd47c267129f6",
+    "docs/TYPESCRIPT.md": "0d7d1b6f3980c61551c69d1ef81c590d822fe14f3eaf4d0c9b0aafd70934163e",
     "web/assets/horizon.png": "0bf53b7da9f78c6b1e3ffe6ea0738576933ea73cf36159f2fce5825b01b7529b",
     "web/assets/oth.png": "18d5ca705e4f2d1ca0dbfedfe716139f786ffa3ddccebcb2b76c67aa6951cd2f"
   },
-  "tree": "9776101275074014d929e671263c1175f55d050f"
+  "tree": "a42592ea18c2ed7e4d6f6b40ded1a51ac1eb0cb5"
 }
