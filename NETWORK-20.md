@@ -1,6 +1,6 @@
 # Orethium network operating guide
 
-**Local release 0.11.0 · Build 22 clients · Test assets only**
+**Local release 0.11.0 · Build 23 clients · Test assets only**
 
 For development, install Node.js 24.21.0 with SQLite and support for both signature families. From the extracted source directory run `npm ci --ignore-scripts`, `npm run lint:prepare`, `npm run lint:verify` and `npm run typecheck`. The packaged server and prebuilt web client also run with the stock compatible Node runtime. Keep test keys away from valuable funds.
 
